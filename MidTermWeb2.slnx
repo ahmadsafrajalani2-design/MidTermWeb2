@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="MidTermWeb2/MidTermWeb2.csproj" />
+  <Project Path="MidTerm.BLL/MidTerm.BLL.csproj" />
+  <Project Path="MidTerm.DAL/MidTerm.DAL.csproj" />
+  <Project Path="MidTermWeb2/MidTerm.API.csproj" />
 </Solution>
